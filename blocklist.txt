@@ -1,0 +1,7 @@
+# Proposed blocks from confirmed malicious findings; review before deployment.
+cdn-mirror-sync.example
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+cloudsync-backup.example
+invoice-viewer-pro.example

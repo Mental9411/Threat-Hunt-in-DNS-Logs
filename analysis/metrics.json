@@ -1,0 +1,111 @@
+{
+  "raw_lines": 120667,
+  "exact_duplicates_dropped": 57,
+  "damaged_lines_dropped": 5,
+  "valid_unique_records": 120605,
+  "unmapped_records": 0,
+  "source_stats": {
+    "hq": {
+      "raw_lines": 82837,
+      "exact_duplicates_dropped": 0,
+      "damaged_lines_dropped": 3,
+      "valid_records": 82834,
+      "first_ist": "2026-11-16T00:00:07.630000+05:30",
+      "last_ist": "2026-11-22T23:59:48.586000+05:30"
+    },
+    "depot": {
+      "raw_lines": 37830,
+      "exact_duplicates_dropped": 57,
+      "damaged_lines_dropped": 2,
+      "valid_records": 37771,
+      "first_ist": "2026-11-16T00:00:11+05:30",
+      "last_ist": "2026-11-22T23:59:12.012000+05:30"
+    }
+  },
+  "h1": {
+    "hostname": "BGM-CTR-02",
+    "domain": "cdn-mirror-sync.example",
+    "queries": 1562,
+    "first_ist": "2026-11-17 14:25:07",
+    "last_ist": "2026-11-22 23:59:12",
+    "median_gap_s": 297.108,
+    "gap_cv": 0.09108241214221655
+  },
+  "h2": [
+    {
+      "day": "2026-11-19",
+      "resolved_domain": "bzd4oepvbncride.example",
+      "queries": 25,
+      "nx_names_per_burst": 23
+    },
+    {
+      "day": "2026-11-20",
+      "resolved_domain": "vxecauqwrzert.example",
+      "queries": 27,
+      "nx_names_per_burst": 31
+    },
+    {
+      "day": "2026-11-21",
+      "resolved_domain": "ijskfrgluefp.example",
+      "queries": 13,
+      "nx_names_per_burst": 17
+    }
+  ],
+  "h3": {
+    "hostname": "HQ-SRV-RPT01",
+    "domain": "cloudsync-backup.example",
+    "queries": 1063,
+    "txt_queries": 1062,
+    "unique_txt_qnames": 1040,
+    "chunks": 1039,
+    "decoded_payload_bytes": 72657,
+    "csv_data_rows": 1200,
+    "csv_columns": 8,
+    "first_txt_ist": "2026-11-21 01:12:03",
+    "last_txt_ist": "2026-11-21 02:35:17"
+  },
+  "h4": {
+    "hostname": "HQ-LT-ACC07",
+    "domain": "invoice-viewer-pro.example",
+    "queries": 2,
+    "first_ist": "2026-11-19 09:58:14",
+    "last_ist": "2026-11-19 09:58:14"
+  },
+  "benign": {
+    "kiosk_heartbeat_queries": 6216,
+    "printer_wpad_queries": 3358,
+    "avshield_txt_queries": 8996,
+    "vaultbox_queries": 574,
+    "sahyapay_queries": 388
+  },
+  "detection_alerts": {
+    "H1": 1,
+    "H1_hosts_domains": [
+      [
+        "BGM-CTR-02",
+        "cdn-mirror-sync.example"
+      ]
+    ],
+    "H2": 3,
+    "H2_hosts": [
+      "HQ-LT-ACC07",
+      "HQ-LT-ACC07",
+      "HQ-LT-ACC07"
+    ],
+    "H3": 1,
+    "H3_hosts_domains": [
+      [
+        "HQ-SRV-RPT01",
+        "cloudsync-backup.example"
+      ]
+    ]
+  },
+  "blocklist": [
+    "cdn-mirror-sync.example",
+    "bzd4oepvbncride.example",
+    "vxecauqwrzert.example",
+    "ijskfrgluefp.example",
+    "cloudsync-backup.example",
+    "invoice-viewer-pro.example"
+  ]
+}
